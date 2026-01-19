@@ -1,0 +1,20 @@
+# Created by .ignore support plugin (hsz.mobi)
+### Example user template ignored
+### Example user template ignored
+# IntelliJ project files
+.idea
+*.iml
+out
+gen
+# Maven
+target/
+# Node
+node_modules/
+# OS
+.DS_Store
+Thumbs.db
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
