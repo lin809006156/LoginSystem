@@ -2,6 +2,7 @@
 
 ## Technologies
 - React 18.2.0
+- Ant Design 5.12.0
 - Axios
 - CSS3
 
@@ -27,8 +28,9 @@ npm run build
 ```
 
 ## Features
-- User Registration
-- User Login
-- Form Validation
-- Error Handling
+- User Registration with Ant Design components
+- User Login with Ant Design components
+- Form Validation (Ant Design Form)
+- Error Handling (Ant Design Alert)
+- Beautiful UI with Ant Design styling
 - Responsive Design
